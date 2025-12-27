@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Grassland Game</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="/client/img/logo.png">
+</head>
+<body>
+  <video id="bg-video" autoplay muted loop playsinline>
+  <source src="/client/img/bg.mp4.mp4" type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
+  <h1>Grassland Emperor</h1>
+
+  <div id="ui">
+    <div>Score: <span id="score">0</span></div>
+    <div>Moves Left: <span id="moves">20</span></div>
+    <div>Level: <span id="level">1</span></div>
+    <div id="turn"></div>
+  </div>
+
+  <div class="grid"></div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
